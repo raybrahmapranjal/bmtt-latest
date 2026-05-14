@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Activities | Blue Mountains Tours & Travels</title>
+    <link rel="stylesheet" href="/src/index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased">
+    <!-- NAVIGATION -->
+    <nav id="navbar" class="sticky-nav py-6 px-8 flex justify-between items-center text-navy">
+        <div class="flex-shrink-0">
+            <a href="index.html">
+                <img src="https://bmtt.in/images/logo.png" alt="BMTT Logo" class="h-12 w-auto object-contain">
+            </a>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-10 text-[10px] font-extrabold uppercase tracking-[0.2em]">
+            <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+            <a href="about.html" class="hover:text-accent transition-colors">About Us</a>
+            <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            <a href="attractions.html" class="hover:text-accent transition-colors">Attractions</a>
+            <a href="activities.html" class="text-accent underline underline-offset-8 decoration-2">Activities</a>
+        </div>
+
+        <a href="contact.html" class="hidden md:block btn-accent text-white px-8 py-3 rounded-full text-[10px] font-extrabold uppercase tracking-widest shadow-xl">
+            Book Now
+        </a>
+
+        <button id="menu-btn" class="md:hidden bg-navy text-white p-3 rounded-2xl">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-navy z-[150] p-12 flex flex-col justify-center items-center text-center space-y-8">
+        <button id="close-menu" class="absolute top-12 right-12 text-white/50 hover:text-white"><i data-lucide="x" class="w-10 h-10"></i></button>
+        <a href="index.html" class="text-white text-5xl font-extrabold hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-white text-5xl font-extrabold hover:text-accent">About</a>
+        <a href="destinations.html" class="text-white text-5xl font-extrabold hover:text-accent">Destiny</a>
+        <a href="attractions.html" class="text-white text-5xl font-extrabold hover:text-accent">Sights</a>
+        <a href="contact.html" class="text-white text-5xl font-extrabold hover:text-accent">Contact</a>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="relative pt-60 pb-32 overflow-hidden bg-slate-50">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://bmtt.in/images/lachen-1.jpg" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <div class="flex items-center justify-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px] mb-8">
+                <span class="w-12 h-1 bg-accent"></span>
+                The Thrill Seekers
+            </div>
+            <h1 class="hero-text text-8xl md:text-[12rem] font-extrabold text-navy mb-12">Action<br>Events</h1>
+            <p class="text-slate-400 max-w-xl mx-auto text-sm font-medium leading-relaxed tracking-wide uppercase">
+                From soaring in the skies to navigating white-water rapids, experience the ultimate Himalayan rush.
+            </p>
+        </div>
+    </section>
+
+    <!-- ACTIVITIES CONTENT -->
+    <section class="py-32 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-48">
+                <!-- 1. Paragliding -->
+                <div class="group bg-slate-50 p-12 rounded-3xl border border-slate-100 hover:bg-navy transition-all duration-500 card-shadow">
+                    <div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mb-10 group-hover:rotate-12 transition-transform">
+                        <img src="https://bmtt.in/images/diving.png" class="w-10 h-10" alt="Paragliding">
+                    </div>
+                    <h3 class="text-3xl font-extrabold text-navy group-hover:text-white mb-6 transition-colors tracking-tight">Paragliding</h3>
+                    <p class="text-slate-500 group-hover:text-slate-400 text-sm font-medium leading-relaxed transition-colors">Exhilarating flights over the majestic valleys. Experience professional guidance and surreal views.</p>
+                </div>
+                <!-- 2. River Rafting -->
+                <div class="group bg-slate-50 p-12 rounded-3xl border border-slate-100 hover:bg-navy transition-all duration-500 card-shadow">
+                    <div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mb-10 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="waves" class="w-10 h-10 text-accent"></i>
+                    </div>
+                    <h3 class="text-3xl font-extrabold text-navy group-hover:text-white mb-6 transition-colors tracking-tight">River Rafting</h3>
+                    <p class="text-slate-500 group-hover:text-slate-400 text-sm font-medium leading-relaxed transition-colors">Navigate white-water rapids in Sikkim's pristine rivers. A high-energy journey for adrenaline fans.</p>
+                </div>
+                <!-- 3. Ropeway -->
+                <div class="group bg-slate-50 p-12 rounded-3xl border border-slate-100 hover:bg-navy transition-all duration-500 card-shadow">
+                    <div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mb-10 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="mountain" class="w-10 h-10 text-accent"></i>
+                    </div>
+                    <h3 class="text-3xl font-extrabold text-navy group-hover:text-white mb-6 transition-colors tracking-tight">Ropeway</h3>
+                    <p class="text-slate-500 group-hover:text-slate-400 text-sm font-medium leading-relaxed transition-colors">Breathtaking aerial views of Gangtok. Glide through the mountains and see the cityscape from above.</p>
+                </div>
+            </div>
+
+            <!-- Enquiry Form (Consistent) -->
+            <div class="bg-navy rounded-[32px] p-16 md:p-24 text-white shadow-2xl relative overflow-hidden">
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+                    <div class="space-y-10">
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                                <span class="w-12 h-1 bg-accent"></span>
+                                Start your adventure
+                            </div>
+                            <h2 class="hero-text text-6xl md:text-8xl font-extrabold text-white leading-none">Ready for<br>Action?</h2>
+                        </div>
+                        <p class="text-xl text-slate-400 font-medium leading-relaxed">Fill out the form to request a personalized activity plan. Our experts will coordinate everything.</p>
+                    </div>
+                    <form class="space-y-10">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                            <div class="space-y-2">
+                                <label class="text-[10px] font-extrabold uppercase text-white/40 tracking-widest">Full Name</label>
+                                <input type="text" placeholder="John Doe" class="w-full border-b-2 border-white/10 bg-transparent px-0 py-4 focus:border-accent transition-all font-medium text-lg text-white">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] font-extrabold uppercase text-white/40 tracking-widest">Phone Number</label>
+                                <input type="text" placeholder="+91 XXXX" class="w-full border-b-2 border-white/10 bg-transparent px-0 py-4 focus:border-accent transition-all font-medium text-lg text-white">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] font-extrabold uppercase text-white/40 tracking-widest">Select Activity</label>
+                                <select class="w-full border-b-2 border-white/10 bg-transparent px-0 py-4 focus:border-accent transition-all font-medium text-lg text-white appearance-none">
+                                    <option class="bg-navy">Paragliding</option>
+                                    <option class="bg-navy">River Rafting</option>
+                                    <option class="bg-navy">Ropeway</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2 text-white/40">
+                                <label class="text-[10px] font-extrabold uppercase text-white/40 tracking-widest">Preferred Date</label>
+                                <input type="date" class="w-full border-b-2 border-white/10 bg-transparent px-0 py-4 focus:border-accent transition-all font-medium text-lg text-white filter invert brightness-200">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full btn-accent text-white py-5 rounded-2xl font-extrabold text-xs uppercase tracking-[0.2em] shadow-xl">SEND REQUEST</button>
+                    </form>
+                </div>
+                <div class="absolute -bottom-20 -right-20 w-80 h-80 bg-accent/20 rounded-full blur-3xl opacity-50"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy text-white pt-32 pb-12 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-20 mb-24">
+            <div class="space-y-10">
+                <img src="https://bmtt.in/footweblogo.png" class="h-20" alt="Footer Logo">
+                <p class="text-slate-400 text-sm leading-relaxed font-medium max-w-xs">
+                    Committed to safe and premium Himalayan tourism since 2018. Member of Department of Tourism, Govt. of Sikkim.
+                </p>
+                <div class="flex items-center gap-6">
+                    <a href="https://www.facebook.com/share/161HqJds9G/" target="_blank" class="text-slate-400 hover:text-accent transition-colors"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    <a href="https://instagram.com/bmtt.in?igshid=YmMyMTA2M2Y=" target="_blank" class="text-slate-400 hover:text-accent transition-colors"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                </div>
+            </div>
+            
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Contact Details</h4>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-slate-300 font-bold text-sm">Gangtok, Sikkim, India</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i data-lucide="phone" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-white font-extrabold text-sm">+91 8101641917</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i data-lucide="mail" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-white font-extrabold text-sm">contact@bmtt.in</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Explore</h4>
+                <ul class="space-y-4 grid grid-cols-2 gap-x-8 text-slate-400 text-xs font-extrabold uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-white transition-all">Home</a></li>
+                    <li><a href="about.html" class="hover:text-white transition-all">About</a></li>
+                    <li><a href="attractions.html" class="hover:text-white transition-all">Sights</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition-all">Contact</a></li>
+                    <li><a href="destinations.html" class="hover:text-white transition-all">Destiny</a></li>
+                    <li><a href="activities.html" class="hover:text-white transition-all">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Verification</h4>
+                <div class="bg-white/5 p-6 rounded-3xl border border-white/10 space-y-4 shadow-inner">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center p-2">
+                             <img src="https://bmtt.in/images/sikkim.png" class="h-8" alt="Sikkim Govt">
+                        </div>
+                        <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-300">Govt. Verified Provider</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] text-slate-500 uppercase font-extrabold tracking-[0.2em] gap-8">
+            <p>&copy; 2026 Blue Mountains Tours & Travels. All rights reserved.</p>
+            <div class="flex gap-10">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const menuBtn = document.getElementById('menu-btn');
+        const closeMenu = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.remove('hidden'); });
+        closeMenu.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
+        
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+    </script>
+</body>
+</html>

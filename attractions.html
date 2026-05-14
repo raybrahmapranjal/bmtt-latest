@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Sights | Blue Mountains Tours & Travels</title>
+    <link rel="stylesheet" href="/src/index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased">
+    <!-- NAVIGATION -->
+    <nav id="navbar" class="sticky-nav py-6 px-8 flex justify-between items-center text-navy">
+        <div class="flex-shrink-0">
+            <a href="index.html">
+                <img src="https://bmtt.in/images/logo.png" alt="BMTT Logo" class="h-12 w-auto object-contain">
+            </a>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-10 text-[10px] font-extrabold uppercase tracking-[0.2em]">
+            <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+            <a href="about.html" class="hover:text-accent transition-colors">About Us</a>
+            <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            <a href="attractions.html" class="text-accent underline underline-offset-8 decoration-2">Attractions</a>
+            <a href="activities.html" class="hover:text-accent transition-colors">Activities</a>
+        </div>
+
+        <a href="contact.html" class="hidden md:block btn-accent text-white px-8 py-3 rounded-full text-[10px] font-extrabold uppercase tracking-widest shadow-xl">
+            Book Now
+        </a>
+
+        <button id="menu-btn" class="md:hidden bg-navy text-white p-3 rounded-2xl">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-navy z-[150] p-12 flex flex-col justify-center items-center text-center space-y-8">
+        <button id="close-menu" class="absolute top-12 right-12 text-white/50 hover:text-white"><i data-lucide="x" class="w-10 h-10"></i></button>
+        <a href="index.html" class="text-white text-5xl font-extrabold hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-white text-5xl font-extrabold hover:text-accent">About</a>
+        <a href="destinations.html" class="text-white text-5xl font-extrabold hover:text-accent">Destiny</a>
+        <a href="attractions.html" class="text-accent text-5xl font-extrabold">Sights</a>
+        <a href="contact.html" class="text-white text-5xl font-extrabold hover:text-accent">Contact</a>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <section class="relative pt-60 pb-32 overflow-hidden bg-slate-50">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://bmtt.in/images/namchi007.jpg" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <div class="flex items-center justify-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px] mb-8">
+                <span class="w-12 h-1 bg-accent"></span>
+                The Best of Sikkim
+            </div>
+            <h1 class="hero-text text-8xl md:text-[12rem] font-extrabold text-navy mb-12">Prime<br>Sights</h1>
+            <p class="text-slate-400 max-w-xl mx-auto text-sm font-medium leading-relaxed tracking-wide uppercase">
+                From high-altitude lakes to spiritual sanctuaries, explore the iconic landmarks that define the Himalayan spirit.
+            </p>
+        </div>
+    </section>
+
+    <!-- ATTRACTIONS CONTENT -->
+    <section class="py-32 px-4 bg-white">
+        <div class="max-w-7xl mx-auto space-y-48">
+            <!-- 1. Nathula -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="rounded-[40px] overflow-hidden card-shadow border-[12px] border-white -rotate-2">
+                    <img src="https://bmtt.in/images/namchi007.jpg" class="w-full h-[500px] object-cover" alt="Nathula Pass">
+                </div>
+                <div class="space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            <span class="w-12 h-1 bg-accent"></span>
+                            Historic Border
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">Nathula<br>Pass</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">Nathula, one of the highest motorable roads in the world, is a pass in the Himalayan peaks that co-joins Sikkim and China.</p>
+                    <a href="https://bmtt.in/nathula" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <!-- 2. Zuluk -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="md:order-2 rounded-[40px] overflow-hidden card-shadow border-[12px] border-white rotate-2">
+                    <img src="https://bmtt.in/images/sittong-1.jpg" class="w-full h-[500px] object-cover" alt="Zuluk">
+                </div>
+                <div class="md:text-right space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center md:justify-end gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            Silk Route Heritage
+                            <span class="w-12 h-1 bg-accent"></span>
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">Zuluk<br>Hamlet</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">Once an ancient Silk Route, Zuluk is found in the lower Himalayas of Eastern Sikkim. It's a hamlet which can be explored any time of the year.</p>
+                    <a href="https://bmtt.in/zuluk" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <!-- 3. Gurudongmar -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="rounded-[40px] overflow-hidden card-shadow border-[12px] border-white -rotate-2">
+                    <img src="https://bmtt.in/images/gurudongmar-1.jpg" class="w-full h-[500px] object-cover" alt="Gurudongmar">
+                </div>
+                <div class="space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            <span class="w-12 h-1 bg-accent"></span>
+                            Glacial Beauty
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">Gurudongmar<br>Lake</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">While the complete Sikkim is situated upon the mountains, we've got a special lake which is elevated 5,430 m from the ocean level.</p>
+                    <a href="https://bmtt.in/gurudongmar" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <!-- 4. Yumthang -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="md:order-2 rounded-[40px] overflow-hidden card-shadow border-[12px] border-white rotate-2">
+                    <img src="https://bmtt.in/images/lachen-1.jpg" class="w-full h-[500px] object-cover" alt="Yumthang">
+                </div>
+                <div class="md:text-right space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center md:justify-end gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            Valley of Flowers
+                            <span class="w-12 h-1 bg-accent"></span>
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">Yumthang<br>Valley</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">The favored Yumthang Valley in North Sikkim is found 140 km north of Gangtok. Famous for its hot springs and yaks.</p>
+                    <a href="https://bmtt.in/yamthan" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <!-- 5. Buddha Park -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="rounded-[40px] overflow-hidden card-shadow border-[12px] border-white -rotate-2">
+                    <img src="https://bmtt.in/images/lepcha-1.jpg" class="w-full h-[500px] object-cover" alt="Buddha Park">
+                </div>
+                <div class="space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            <span class="w-12 h-1 bg-accent"></span>
+                            Spiritual Landmark
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">The Buddha<br>Park</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">Situated near Ravangla, the Famous Buddha Park was constructed on account of the 2550th birth anniversary of Buddha.</p>
+                    <a href="https://bmtt.in/buddhapark" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+
+            <!-- 6. Skywalk -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div class="md:order-2 rounded-[40px] overflow-hidden card-shadow border-[12px] border-white rotate-2">
+                    <img src="https://bmtt.in/images/pelling-1.jpg" class="w-full h-[500px] object-cover" alt="Skywalk">
+                </div>
+                <div class="md:text-right space-y-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center md:justify-end gap-4 text-accent uppercase tracking-[0.2em] font-extrabold text-[10px]">
+                            Modern Engineering
+                            <span class="w-12 h-1 bg-accent"></span>
+                        </div>
+                        <h3 class="text-6xl font-extrabold text-navy leading-none">Pelling<br>Skywalk</h3>
+                    </div>
+                    <p class="text-xl text-slate-500 font-medium leading-relaxed">India's first ever glass skywalk inaugurated in 2018 is one of the foremost desired attractions of Sikkim.</p>
+                    <a href="https://bmtt.in/pelling" class="inline-flex items-center gap-3 font-extrabold text-navy hover:text-accent transition-colors uppercase tracking-[0.2em] text-[10px]">View Detail <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy text-white pt-32 pb-12 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-20 mb-24">
+            <div class="space-y-10">
+                <img src="https://bmtt.in/footweblogo.png" class="h-20" alt="Footer Logo">
+                <p class="text-slate-400 text-sm leading-relaxed font-medium max-w-xs">
+                    Committed to safe and premium Himalayan tourism since 2018. Member of Department of Tourism, Govt. of Sikkim.
+                </p>
+                <div class="flex items-center gap-6">
+                    <a href="https://www.facebook.com/share/161HqJds9G/" target="_blank" class="text-slate-400 hover:text-accent transition-colors"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                    <a href="https://instagram.com/bmtt.in?igshid=YmMyMTA2M2Y=" target="_blank" class="text-slate-400 hover:text-accent transition-colors"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                </div>
+            </div>
+            
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Contact Details</h4>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-slate-300 font-bold text-sm">Gangtok, Sikkim, India</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i data-lucide="phone" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-white font-extrabold text-sm">+91 8101641917</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i data-lucide="mail" class="w-5 h-5 text-accent shrink-0"></i>
+                        <span class="text-white font-extrabold text-sm">contact@bmtt.in</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Explore</h4>
+                <ul class="space-y-4 grid grid-cols-2 gap-x-8 text-slate-400 text-xs font-extrabold uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-white transition-all">Home</a></li>
+                    <li><a href="about.html" class="hover:text-white transition-all">About</a></li>
+                    <li><a href="attractions.html" class="hover:text-white transition-all">Sights</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition-all">Contact</a></li>
+                    <li><a href="destinations.html" class="hover:text-white transition-all">Destiny</a></li>
+                    <li><a href="activities.html" class="hover:text-white transition-all">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-8">
+                <h4 class="text-[10px] font-extrabold uppercase tracking-[0.3em] text-accent">Verification</h4>
+                <div class="bg-white/5 p-6 rounded-3xl border border-white/10 space-y-4 shadow-inner">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center p-2">
+                             <img src="https://bmtt.in/images/sikkim.png" class="h-8" alt="Sikkim Govt">
+                        </div>
+                        <p class="text-[10px] font-extrabold uppercase tracking-widest text-slate-300">Govt. Verified Provider</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] text-slate-500 uppercase font-extrabold tracking-[0.2em] gap-8">
+            <p>&copy; 2026 Blue Mountains Tours & Travels. All rights reserved.</p>
+            <div class="flex gap-10">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const menuBtn = document.getElementById('menu-btn');
+        const closeMenu = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.remove('hidden'); });
+        closeMenu.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
+        
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+    </script>
+</body>
+</html>
